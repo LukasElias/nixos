@@ -28,6 +28,7 @@
         scrollback_lines = 1000;
         tab_bar_align = "center";
         background_opacity = 0.95;
+        remember_window_size = "no";
 
         background = "#${config.colorScheme.palette.base00}";
         foreground = "#${config.colorScheme.palette.base05}";
