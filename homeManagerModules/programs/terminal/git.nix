@@ -21,6 +21,7 @@
       settings = {
         user.name = config.myHomeManager.programs.terminal.git.name;
         user.email = config.myHomeManager.programs.terminal.git.email;
+        init.defaultBranch = "main";
       };
     };
   };
