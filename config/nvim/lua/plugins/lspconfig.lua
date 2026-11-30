@@ -3,6 +3,7 @@ local servers = {
 	"lua_ls",
 	"nil_ls",
 	"qmlls",
+	"hls",
 }
 
 local on_attach = function(_, bufnr)
