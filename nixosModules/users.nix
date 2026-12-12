@@ -13,13 +13,16 @@
   };
 
   config = lib.mkIf config.myNixos.users.enable {
-    users.users."${config.myNixos.users.name}" = {
-      isNormalUser = true;
-      extraGroups = [
-        "wheel"
-        "seat"
-        "plugdev"
-      ];
+    users = {
+      groups.plugdev = {};
+      users."${config.myNixos.users.name}" = {
+        isNormalUser = true;
+        extraGroups = [
+          "wheel"
+          "seat"
+          "plugdev"
+        ];
+      };
     };
 
     home-manager = {
