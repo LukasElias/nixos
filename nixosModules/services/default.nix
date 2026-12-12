@@ -11,6 +11,7 @@
     ./pipewire.nix
     ./printing.nix
     ./tlp.nix
+    ./udev.nix
     ./udisks2.nix
     ./upower.nix
   ];
@@ -26,6 +27,7 @@
     pipewire.enable = lib.mkDefault true;
     printing.enable = lib.mkDefault true;
     tlp.enable = lib.mkDefault true;
+    udev.enable = lib.mkDefault true;
     udisks2.enable = lib.mkDefault true;
     upower.enable = lib.mkDefault true;
   };
