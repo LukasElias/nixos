@@ -4,6 +4,7 @@ local servers = {
 	"nil_ls",
 	"qmlls",
 	"hls",
+	"pylsp",
 }
 
 local on_attach = function(_, bufnr)
