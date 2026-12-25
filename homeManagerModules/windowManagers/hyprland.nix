@@ -444,8 +444,8 @@ in {
           };
           directionKeys = {
             H = "left";
-            J = "up";
-            K = "down";
+            J = "down";
+            K = "up";
             L = "right";
           };
         in
