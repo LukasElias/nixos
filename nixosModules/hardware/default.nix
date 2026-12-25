@@ -6,6 +6,7 @@
   imports = [
     ./bluetooth.nix
     ./graphics.nix
+    ./qmk.nix
   ];
 
   options.myNixos.hardware = {
@@ -15,5 +16,6 @@
   config.myNixos.hardware = lib.mkIf config.myNixos.hardware.enable {
     graphics.enable = lib.mkDefault true;
     bluetooth.enable = lib.mkDefault true;
+    qmk.enable = lib.mkDefault true;
   };
 }
