@@ -1,4 +1,8 @@
-{...}: {
+{
+  inputs,
+  config,
+  ...
+}: {
   nix = {
     settings = {
       substituters = ["https://hyprland.cachix.org"];
@@ -15,5 +19,13 @@
       dates = "weekly";
       options = "--delete-older-than 5d";
     };
+    registry.nixpkgs.flake = inputs.nixpkgs;
+    nixPath = [
+      "nixpkgs=${inputs.nixpkgs}"
+    ];
   };
+
+  systemd.tmpfiles.rules = [
+    "L+ /etc/nixos - - - - /home/${config.myNixos.users.name}/nixos"
+  ];
 }
