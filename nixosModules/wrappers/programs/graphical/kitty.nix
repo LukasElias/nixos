@@ -25,6 +25,7 @@ in {
           tab_bar_align = "center";
           background_opacity = 0.95;
           shell_integration = "no-cursor";
+          remember_window_size = "no";
         };
       }).wrapper;
     environment.systemPackages = [
