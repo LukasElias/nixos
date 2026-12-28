@@ -633,7 +633,17 @@ in {
                 key = "SHIFT + ${toString (lib.mod (i + 1) 10)}";
                 dispatcher = "hl.dsp.window.move({ workspace = \"${toString (i + 1)}\" })";
               })
-            10);
+            10)
+          ++ [
+            (bindKey {
+              key = "mouse:276";
+              dispatcher = "hl.dsp.focus({ workspace = \"r+1\" })";
+            })
+            (bindKey {
+              key = "mouse:275";
+              dispatcher = "hl.dsp.focus({ workspace = \"r-1\" })";
+            })
+          ];
       };
     };
 
