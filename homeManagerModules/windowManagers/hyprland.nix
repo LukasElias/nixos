@@ -608,17 +608,17 @@ in {
           ]
           # Binds for windows
           ++ (lib.mapAttrsToList (key: direction:
-            bindKey {
-              inherit key;
-              dispatcher = "hl.dsp.focus({ direction = \"${direction}\" })";
-            })
-          directionKeys)
+              bindKey {
+                inherit key;
+                dispatcher = "hl.dsp.focus({ direction = \"${direction}\" })";
+              })
+            directionKeys)
           ++ (lib.mapAttrsToList (key: direction:
-            bindKey {
-              key = "SHIFT + ${key}";
-              dispatcher = "hl.dsp.window.move({ direction = \"${direction}\" })";
-            })
-          directionKeys)
+              bindKey {
+                key = "SHIFT + ${key}";
+                dispatcher = "hl.dsp.window.move({ direction = \"${direction}\" })";
+              })
+            directionKeys)
           # Binds for workspaces
           ++ (lib.genList
             (i:
